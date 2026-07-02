@@ -15,7 +15,7 @@
 
 /* CARD DESTAQUE - Parceria Einstein */
 .applicationCard.featured {
-  border: 2px solid #0056a7;
+  border: 2px solid var(--violet-500);
   background: linear-gradient(135deg, #f8faff 0%, #ffffff 100%);
 }
 
@@ -25,12 +25,12 @@
 
 .badge {
   position: absolute;
-  top: -10px;
+  top: -1px;
   right: 20px;
-  background: #0056a7;
+  background: var(--violet-500);
   color: #ffffff;
   padding: 4px 16px;
-  border-radius: 20px;
+  border-radius: 20rem 0;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.5px;
@@ -117,12 +117,12 @@
 }
 
 .linkDeploy {
-  background: #0056a7;
+  background: var(--violet-500);
   color: #ffffff;
 }
 
 .linkDeploy:hover {
-  background: #003d7a;
+  background: var(--violet-500);
   transform: scale(0.98);
 }
 

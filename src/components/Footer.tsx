@@ -63,17 +63,17 @@ export function Footer () {
           </div>
         </div>
 
-        {/* COLUNA 3: CONTATO */}
+        {/* COLUNA 2: CONTATO */}
         <div className={styles.column}>
           <h4 className={styles.columnTitle}>Contato</h4>
           <ul className={styles.contactList}>
             <li>
               <span className={styles.contactIcon}>📧</span>
-              <a href="mailto:nadiduno@gmail.com">nadiduno@gmail.com</a>
+              <a href="mailto:nadiduno@gmail.com" target="_blank">nadiduno@gmail.com</a>
             </li>
             <li>
               <span className={styles.contactIcon}>📱</span>
-              <a href="tel:+584122904297">+58 412 290 4297</a>
+              <a href="https://wa.me/584122904297?text=Olá%20Nadi!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar" target="_blank">+58 412 290 4297</a>
             </li>
             <li>
               <span className={styles.contactIcon}>📍</span>
@@ -86,11 +86,17 @@ export function Footer () {
           </ul>
         </div>
 
-        {/* COLUNA 4: TECH STACK (opcional) */}
+        {/* COLUNA 3: TECH STACK */}
         <div className={styles.column}>
           <h4 className={styles.columnTitle}>Tech Stack</h4>
           <div className={styles.techTags}>
             <span className={styles.techTag}>Python</span>
+            <span className={styles.techTag}>Pandas</span>
+            <span className={styles.techTag}>NumPy</span>
+            <span className={styles.techTag}>Scrapy</span>
+            <span className={styles.techTag}>BeautifulSoup</span>
+            <span className={styles.techTag}>Matplotlib</span>
+
             <span className={styles.techTag}>SQL</span>
             <span className={styles.techTag}>Power BI</span>
             <span className={styles.techTag}>Git</span>
@@ -98,6 +104,7 @@ export function Footer () {
             <span className={styles.techTag}>Data Warehouse</span>
             <span className={styles.techTag}>LGPD</span>
             <span className={styles.techTag}>Scrum</span>
+            <span className={styles.techTag}>Estatística</span>
           </div>
         </div>
       </div>

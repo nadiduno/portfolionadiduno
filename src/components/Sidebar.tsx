@@ -41,7 +41,7 @@ export function Sidebar () {
             </a>
 
             <a
-              href=""
+              href="https://wa.me/584122904297?text=Olá%20Nadi!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar"
               target="_blank"
               className={styles.socialnetworks}
               rel="noreferrer"
