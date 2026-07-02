@@ -41,7 +41,7 @@ export function Sidebar () {
             </a>
 
             <a
-              href="https://api.whatsapp.com/send/?phone=584122904297&text&type=phone_number&app_absent=0"
+              href="npm run dev"
               target="_blank"
               className={styles.socialnetworks}
               rel="noreferrer"
