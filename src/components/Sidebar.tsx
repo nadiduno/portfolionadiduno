@@ -41,7 +41,7 @@ export function Sidebar () {
             </a>
 
             <a
-              href="npm run dev"
+              href=""
               target="_blank"
               className={styles.socialnetworks}
               rel="noreferrer"
@@ -49,7 +49,7 @@ export function Sidebar () {
               <img
                 className={styles.logosocial}
                 src={'https://github.com/nadiduno/PortfolioNadi/blob/main/src/assets/Whatsapp.svg?raw=true'}
-                // alt=""
+                // alt="" 
                 title='Whatsapp'
               />
             </a>

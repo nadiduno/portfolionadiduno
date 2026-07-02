@@ -4,7 +4,7 @@ import styles from './DataProject.module.css'
 const appsme: AppMeType[] = [
   {
     id: 1,
-    title: 'Analytech',
+    title: 'Dashboard de Cientistas',
     about: 'Dashboard de Cientistas',
     urlApp: {
       photo: 'https://github.com/nadiduno/PortfolioNadi/blob/main/src/assets/App1.png?raw=true',

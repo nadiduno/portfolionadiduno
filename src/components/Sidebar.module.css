@@ -64,7 +64,7 @@
 
 .logosocial:hover {
   opacity: .6;
-  transform: scale(1.2);
+  transform: scale(1.4);
 }
 
 .socialnetworks {
@@ -93,6 +93,7 @@
   transition: background-color 0.1s;
   border-top: 1.25px solid var(--violet-500);
 }
+
 
 
 @media only screen and (min-width: 768px) {

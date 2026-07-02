@@ -10,10 +10,11 @@
 
 .textdynamic {
     color: var(--violet-500);
-    font-size: 1.5rem;
+    font-size: 1.25rem;
 }
 
 .text1 {
+    margin-top: -1rem;
     color: var(--green-700);
 }
 
@@ -33,6 +34,36 @@
 .wrap {
     display: grid;
     grid-template-columns: repeat(6,2fr);
+}
+
+/* ===== TYPEWRITER ===== */
+.typewriterContainer {
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+  margin: 0,25rem 0;
+  padding: 8px 0;
+  border-bottom: 2px solid rgba(0, 86, 167, 0.15);
+}
+
+.typewriterText {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: white;
+  line-height: 1.4;
+  min-height: 40px;
+}
+
+.cursor {
+  display: inline-block;
+  font-size: 1.8rem;
+  font-weight: 300;
+  margin-left: 2px;
+  animation: blink 0.8s step-end infinite;
+}
+.heartText {
+  font-size: 1.05rem;
+  margin: 12px 0 8px;
 }
 
 

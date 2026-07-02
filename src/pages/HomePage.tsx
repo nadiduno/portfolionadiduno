@@ -5,6 +5,7 @@ import { DataScience } from '../components/DataScience'
 // import { TeacherTI } from '../components/TeacherTI'
 
 import styles from './HomePage.module.css'
+import { Footer } from '../components/Footer'
 
 export function HomePage () {
   return (
@@ -23,6 +24,7 @@ export function HomePage () {
                 {/* <DeveloperWeb /> */}
                 {/* <TeacherTI /> */}
             </div>
+            <Footer />
         </>
   )
 }

@@ -38,7 +38,7 @@ export function ApplicationMe ({ appme }: AppProps) {
               rel="noreferrer"
               className={styles.buttonviolet}
             >
-              <span className={styles.textButtom}>Ver Aplicação</span>
+              <span className={styles.textButtom}>Ver Dashboards</span>
             </a>
             <a
               href={appme.urlApp.github}
@@ -46,7 +46,7 @@ export function ApplicationMe ({ appme }: AppProps) {
               rel="noreferrer"
               className={styles.buttonviolet}
             >
-              <span className={styles.textButtom}>Ver Código</span>
+              <span className={styles.textButtom}>Ver GitHub</span>
             </a>
           </div>
         </div>

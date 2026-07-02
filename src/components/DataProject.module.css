@@ -1,6 +1,6 @@
 .layoutMain {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  /* grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); */
   gap: 32px;
   padding: 20px 0;
   width: 100%;
@@ -11,6 +11,7 @@
 .layout {
     display: grid;
     justify-content: center;
+    justify-items: center;
 }
 
 @media only screen and (min-width: 768px) {
@@ -21,5 +22,7 @@
     }
     .layout {
         grid-template-columns: repeat(3, 1fr);
+        margin: 0 auto;
+        justify-items: left;  
     }
 }
