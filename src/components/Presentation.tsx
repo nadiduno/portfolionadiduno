@@ -31,12 +31,12 @@ export function Presentation () {
     'Transformo dados em decisões estratégicas'
   ]
 
-  const typingSpeed = 80 // velocidade de digitação (ms)
-  const deletingSpeed = 40 // velocidade de deletar (ms)
-  const pauseTime = 2000 // pausa entre frases (ms)
+  const typingSpeed = 80
+  const deletingSpeed = 40
+  const pauseTime = 2000
 
   useEffect(() => {
-    let timer: NodeJS.Timeout
+    let timer: ReturnType<typeof setTimeout>
 
     if (isPaused) {
       timer = setTimeout(() => {
@@ -49,25 +49,21 @@ export function Presentation () {
     const currentText = texts[textIndex]
 
     if (!isDeleting) {
-      // DIGITANDO
       if (charIndex < currentText.length) {
         timer = setTimeout(() => {
           setDisplayText(prev => prev + currentText.charAt(charIndex))
           setCharIndex(prev => prev + 1)
         }, typingSpeed)
       } else {
-        // TERMINOU DE DIGITAR - FAZ PAUSA
         setIsPaused(true)
       }
     } else {
-      // DELETANDO
       if (charIndex > 0) {
         timer = setTimeout(() => {
           setDisplayText(prev => prev.slice(0, -1))
           setCharIndex(prev => prev - 1)
         }, deletingSpeed)
       } else {
-        // TERMINOU DE DELETAR - PRÓXIMA FRASE
         setIsDeleting(false)
         setTextIndex(prev => (prev + 1) % texts.length)
       }
@@ -92,7 +88,6 @@ export function Presentation () {
               <span className={styles.titleHighlight}>Cientista de Dados</span>
             </h2>
             
-            {/* TYPEWRITER */}
             <div className={styles.typewriterContainer}>
               <span className={styles.typewriterText}>{displayText}</span>
               <span className={styles.cursor}>|</span>
