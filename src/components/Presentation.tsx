@@ -1,32 +1,28 @@
 import { useState, useEffect } from 'react'
 import styles from './Presentation.module.css'
-
-import logoStyled from '../assets/logoStyledComponent.svg'
-import logoTypeScript from '../assets/logoTypeScript.svg'
 import logoMongoDB from '../assets/logoMongoDB.svg'
 import logoPython from '../assets/logoPython.svg'
 import logoSQL from '../assets/logoSQL.svg'
-import logoSass from '../assets/logoSass.svg'
-import logoFigma from '../assets/logoFigma.svg'
 import logoGitBash from '../assets/logoGitBash.svg'
 import logoGitHub from '../assets/logoGitHub.svg'
 import logoJupyter from '../assets/logoJupyter.svg'
 import logoPowerBI from '../assets/logoPowerBI.svg'
-import logoReact from '../assets/logoReact.svg'
 
-const logos: string[] = [`${logoPython}`, `${logoSQL}`, `${logoMongoDB}`, `${logoJupyter}`, `${logoPowerBI}`, `${logoReact}`, `${logoTypeScript}`, `${logoStyled}`, `${logoSass}`, `${logoFigma}`, `${logoGitBash}`, `${logoGitHub}`]
+const logos: string[] = [`${logoPython}`, `${logoSQL}`, `${logoMongoDB}`,`${logoJupyter}`, `${logoPowerBI}`,`${logoGitBash}`, `${logoGitHub}`]
 
 export function Presentation () {
   const [textIndex, setTextIndex] = useState(0)
-  const texts = ['Sou Cientista de Dados', 'Sou Desenvolvedora web', 'Sou Professora de TI']
+  // ALTERADO: Foco em Engenharia de Dados
+  const texts = [
+    'Sou Cientista de Dados', 
+    'Sou Engenheira de Dados em formação', 
+    'Transformo dados em decisões estratégicas'
+  ]
 
   useEffect(() => {
-    // Atualiza o índice do texto a cada 20 segundos
     const interval = setInterval(() => {
       setTextIndex((prevIndex) => (prevIndex + 1) % texts.length)
     }, 5000)
-
-    // Limpa o intervalo quando o componente é desmontado
     return () => { clearInterval(interval) }
   }, [])
 
@@ -35,19 +31,22 @@ export function Presentation () {
       <main className={styles.wrapper}>
         <div className={styles.boxmain}>
           <div className={styles.box1}>
-
             <h1 className={styles.textdynamic}>{texts[textIndex]}</h1>
-            <p>Formada em matemática com especialização em TI pela Universidade Federal &quot;Francisco de Miranda&quot; na Venezuela.</p>
-            <span>Apaixonada por conectar</span>
-            <span className={styles.text1}> pessoas </span>
-            <span>através da Educação e a Tecnologia.</span>
+            <p>
+              Matemática de formação com especialização em TI pela 
+              Universidade Federal "Francisco de Miranda" na Venezuela. 
+              Minha base matemática me permite compreender profundamente 
+              os padrões nos dados.
+            </p>
+            <span>Apaixonada por </span>
+            <span className={styles.text1}> conectar dados a decisões </span>
+            <span>que geram impacto, especialmente na área da saúde.</span>
             <br />
             <br />
-            <p>Gosto {'<💜/>'} de criar soluções usáveis e acessíveis.</p>
-            <p className={styles.text1}>Tech</p>
+            <p>Gosto {'<💜/>'} de criar soluções usáveis, acessíveis e escaláveis.</p>
+            <p className={styles.text1}>Tech Stack</p>
             <div className={styles.wrap}>
               {logos.map((logo, index) => (
-
                 <img
                   key={index}
                   src={logo}
@@ -57,11 +56,9 @@ export function Presentation () {
                 />
               ))}
             </div>
-
           </div>
         </div>
-      </ main>
+      </main>
     </div>
-
   )
 }

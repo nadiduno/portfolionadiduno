@@ -1,21 +1,20 @@
-// import { NavLink } from 'react-router-dom'
 import styles from './DataScience.module.css'
 import { DataProject } from './DataProject'
-import { DataPython } from './DataPython'
+import { DataProjectMain } from './DataProjectMain'
 
 export function DataScience () {
   return (
     <div className={styles.layout}>
       <p className={styles.textmain}>Em dados</p>
       <p>
-        Exploro, trato e depuro dados, para extrair insights que possam ajudar na tomada de decisões.
+        Construo pipelines de dados, modelo arquiteturas em Data Warehouse e 
+        crio dashboards interativos para transformar dados brutos em insights estratégicos.
       </p>
       <hr />
       <div className={styles.wrap}>
-        <DataPython />
+        <DataProjectMain />
         <DataProject />
       </div>
     </div>
-
   )
 }

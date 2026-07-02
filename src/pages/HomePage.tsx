@@ -1,8 +1,8 @@
 import { Sidebar } from '../components/Sidebar'
 import { Presentation } from '../components/Presentation'
 import { DataScience } from '../components/DataScience'
-import { DeveloperWeb } from '../components/DeveloperWeb'
-import { TeacherTI } from '../components/TeacherTI'
+// import { DeveloperWeb } from '../components/DeveloperWeb'
+// import { TeacherTI } from '../components/TeacherTI'
 
 import styles from './HomePage.module.css'
 
@@ -20,8 +20,8 @@ export function HomePage () {
             <div className={styles.area}>
                 <h2>Meus trabalhos</h2>
                 <DataScience />
-                <DeveloperWeb />
-                <TeacherTI />
+                {/* <DeveloperWeb /> */}
+                {/* <TeacherTI /> */}
             </div>
         </>
   )
