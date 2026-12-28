@@ -1,48 +1,28 @@
-[![Author](https://img.shields.io/badge/Dev-Nadi%20Duno-blueviolet%20)](https://portfolio-nadi.vercel.app/)
-[![Social](https://img.shields.io/twitter/follow/nadiduno?label=%40nadiduno&style=social)](https://twitter.com/nadiduno)
-[![Linkedin](https://img.shields.io/badge/in-Nadi%20Duno-blue)](https://www.linkedin.com/in/nadiduno/)
-<br />
-<br />
-#Portfólio 
+# Portfólio de Nadi Duno
 
-Apresentando meus trabalhos com as principais tecnologias do mercado: 
-- Dados: (SQL Python | PowerBi)
-- Desenvolvimento web: (React | TypeScript | TailwindCSS) 
+Ciência de dados, painéis e agentes de IA, com resultados medidos.
 
-<br />
-<br />
+Site: https://portfolionadiduno.vercel.app/
 
-<div>
-  <img 
-    alt="Portfólio de Nadi Duno"
-    src="https://github.com/nadiduno/portfolionadiduno/blob/main/.github/ImgApp.png" 
-    width="70%"
-  >
-  <br />
-</div>
-
-![Languages](https://img.shields.io/badge/%3C%2F%3E-languages-lightgrey)<br/>
-[ReactJS](https://reactjs.org/) | [Vite](https://vitejs.dev/) | [Node.js](https://nodejs.org/en/download/) | [NPM](https://www.npmjs.com/)
-
+## Como rodar
 
 ```bash
-# Cretate project | Vite
-$ npm create vite@latest
-
-# Install the dependencies
-$ npm i
-
-# Run the developer
-$ npm run dev
+npm install
+npm run dev      # desenvolvimento
+npm run lint     # verificação de código
+npm run build    # versão de produção, em dist/
 ```
-<br />
 
-By DevRel <::heart:: /> [Nadi Duno](https://www.linkedin.com/in/nadiduno/) © 2023
-<br />
-<br />
+Feito com React, TypeScript e Vite.
 
-Este é meu [Diario de estudo](https://devrelnadiduno.blogspot.com/) 
-<br />
-<br />
+## Como atualizar o conteúdo
 
-[Link do Potfólio](https://portfolionadiduno.vercel.app/) 
+Todos os textos, números e links ficam em `src/data/content.ts`. Os componentes em `src/components` só exibem esses dados.
+
+- **Projeto novo:** acrescente um item em `projects`, com a métrica, a origem dos dados e as limitações.
+- **Painel no Looker Studio:** cole o link público em `lookerStudioUrl`. O botão aparece sozinho.
+- **Imagens do site:** ficam em `src/assets/site`, em WebP.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/nadiduno/) · [GitHub](https://github.com/nadiduno)
