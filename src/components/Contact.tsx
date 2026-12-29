@@ -1,4 +1,4 @@
-import { contact } from '../data/content'
+import { contact, socials } from '../data/content'
 
 export function Contact (): JSX.Element {
   return (
@@ -12,8 +12,10 @@ export function Contact (): JSX.Element {
         <p className="actions">
           <a className="button" href={`mailto:${contact.email}`}>{contact.email}</a>
           <a className="button ghost" href={contact.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a>
-          <a className="button ghost" href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
           <a className="button ghost" href={contact.github} target="_blank" rel="noreferrer">GitHub</a>
+          {socials.map(({ label, href }) => (
+            <a key={href} className="button ghost" href={href} target="_blank" rel="noreferrer">{label}</a>
+          ))}
         </p>
       </div>
     </footer>

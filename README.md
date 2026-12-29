@@ -21,8 +21,9 @@ Todos os textos, números e links ficam em `src/data/content.ts`. Os componentes
 
 - **Projeto novo:** acrescente um item em `projects`, com a métrica, a origem dos dados e as limitações.
 - **Painel no Looker Studio:** cole o link público em `lookerStudioUrl`. O botão aparece sozinho.
+- **Redes sociais:** ficam em `socials` e aparecem na abertura e no contato.
 - **Imagens do site:** ficam em `src/assets/site`, em WebP.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/nadiduno/) · [GitHub](https://github.com/nadiduno)
+[LinkedIn](https://www.linkedin.com/in/nadiduno) · [Instagram](https://www.instagram.com/nadiduno.dev) · [Blog](https://devrelnadiduno.blogspot.com) · [GitHub](https://github.com/nadiduno)

@@ -49,9 +49,15 @@ const powerBi = (id: string): string => `https://app.powerbi.com/view?r=${id}`
 export const contact = {
   email: 'nadiduno@gmail.com',
   whatsapp: 'https://wa.me/5511917592161?text=Ol%C3%A1%20Nadi!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar',
-  linkedin: 'https://www.linkedin.com/in/nadiduno/',
   github: 'https://github.com/nadiduno'
 }
+
+// Aparecem na abertura e no contato, nesta ordem.
+export const socials: Link[] = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/nadiduno' },
+  { label: 'Instagram', href: 'https://www.instagram.com/nadiduno.dev' },
+  { label: 'Blog', href: 'https://devrelnadiduno.blogspot.com' }
+]
 
 export const highlights = [
   { value: '83%', label: 'dos casos rotulados encontrados revisando só 10% das transações', source: 'Agente Financeiro, dados sintéticos' },

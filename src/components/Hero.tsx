@@ -1,5 +1,6 @@
 import nadi from '../assets/site/nadi.webp'
-import { contact, highlights } from '../data/content'
+import { contact, highlights, socials } from '../data/content'
+import { Links } from './Links'
 
 export function Hero (): JSX.Element {
   return (
@@ -25,6 +26,7 @@ export function Hero (): JSX.Element {
             <a className="button" href="#projetos">Ver resultados</a>
             <a className="button ghost" href={contact.whatsapp} target="_blank" rel="noreferrer">Conversar no WhatsApp</a>
           </p>
+          <Links links={socials} />
         </div>
         <img
           className="portrait"
